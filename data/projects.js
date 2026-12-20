@@ -1,0 +1,36 @@
+export const projects = [
+  {
+    slug: "project-one",
+    title: "Project One",
+    tagline: "One-line summary of what you designed and why it mattered.",
+    cover: "/images/project-one-cover.jpg",
+    tags: ["UX Research", "UI Design", "Prototyping"],
+    role: "UX/UI Designer",
+    timeline: "8 weeks",
+    team: "Solo project",
+    tools: "Figma, Maze, Miro",
+    sections: [
+      { heading: "The problem", body: "Who are the users and what wasn't working?" },
+      { heading: "Research", body: "What you did and what you learned." },
+      { heading: "Key insight", body: "The insight that shaped your direction." },
+      { heading: "Process and iterations", body: "Sketches, wireframes, and versions you abandoned." },
+      { heading: "Final solution", body: "Polished screens and a prototype link." },
+      { heading: "Results and reflection", body: "Outcomes and what you'd do differently." },
+    ],
+  },
+  {
+    slug: "project-two",
+    title: "Project Two",
+    tagline: "Another one-line summary.",
+    cover: "/images/project-two-cover.jpg",
+    tags: ["Mobile App", "User Testing"],
+    role: "UX/UI Designer",
+    timeline: "6 weeks",
+    team: "Team of 4",
+    tools: "Figma, FigJam",
+    sections: [
+      { heading: "The problem", body: "Placeholder text." },
+      { heading: "Final solution", body: "Placeholder text." },
+    ],
+  },
+];
