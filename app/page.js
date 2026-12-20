@@ -6,11 +6,12 @@ export default function Home() {
     <main className="max-w-5xl mx-auto px-6 py-16">
       <header className="mb-16">
         <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-          Hi, I'm Your Name.
+          Hi, I'm Valeria Heredia Crespo.
         </h1>
         <p className="mt-4 text-lg text-gray-600 max-w-2xl">
-          I'm a UX/UI design student who turns messy problems into clear,
-          human-centered interfaces.
+          I am a Master of Business and Science (MBS) graduate student at Rutgers University.
+          My focus is blending intuitive, human-centered design with a creative, strategic, data-driven business mindset to build 
+          solutions that are both highly usable and measurable.
         </p>
       </header>
 
